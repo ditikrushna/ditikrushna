@@ -59,30 +59,6 @@ e81b3c4                  HKUST         Research Intern                          
 9d4c8e1                  Oracle        Backend Intern                            2018
 ```
 
-### `$ ls ~/src`
-
-| Project | Stack | What it does |
-| --- | --- | --- |
-| [**HuntWeaver**](https://github.com/ditikrushna/huntweaver) | Python · DuckDB · MITRE ATT&CK · Ollama | Local-first threat hunt copilot. Ingest logs, test hypotheses, keep evidence on disk. |
-| [**cloud-regions-info**](https://github.com/ditikrushna/cloud-regions-info) | Python · [PyPI](https://pypi.org/project/cloud-regions-info/) | Region metadata across AWS, Azure, GCP, and other providers. |
-
-### `$ gh pr list --author @me`
-
-Upstream patches in security and developer tools. Live list: [ditikrushna.life/opensource](https://www.ditikrushna.life/opensource).
-
-| Status | Repo | Change |
-| --- | --- | --- |
-| merged | [NuGuardAI/nuguard](https://github.com/NuGuardAI/nuguard) | [#913](https://github.com/NuGuardAI/nuguard/pull/913) ignore empty personal fields in exposure findings |
-| merged | [NuGuardAI/nuguard](https://github.com/NuGuardAI/nuguard) | [#885](https://github.com/NuGuardAI/nuguard/pull/885) flag slices of OCR text in Python logging |
-| open | [NuGuardAI/nuguard](https://github.com/NuGuardAI/nuguard) | [#948](https://github.com/NuGuardAI/nuguard/pull/948) report accepted unauthenticated writes as inconclusive |
-| open | [NuGuardAI/nuguard](https://github.com/NuGuardAI/nuguard) | [#946](https://github.com/NuGuardAI/nuguard/pull/946) recognise personal data in JSON responses |
-| open | [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) | [#14145](https://github.com/prowler-cloud/prowler/pull/14145) skip SSM Incidents check without a replication set |
-| open | [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) | [#13928](https://github.com/prowler-cloud/prowler/pull/13928) correct NIST 800-53 Rev 5 AWS control mapping |
-| merged | [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) | [#11635](https://github.com/ParadevAI/Paradev/pull/11635) ignore extra Enter presses while generating an API key |
-| merged | [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) | [#11634](https://github.com/ParadevAI/Paradev/pull/11634) cancel project rename on Escape |
-| open | [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) | [#11524](https://github.com/ParadevAI/Paradev/pull/11524) `agents models` — list an agent's models and efforts |
-| open | [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev) | [#11523](https://github.com/ParadevAI/Paradev/pull/11523) add `--surface` to `agents create` |
-
 ### `$ git log --graph --since='1 year ago'`
 
 <p align="center">
