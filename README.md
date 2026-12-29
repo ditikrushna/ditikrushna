@@ -59,20 +59,6 @@ e81b3c4                  HKUST         Research Intern                          
 9d4c8e1                  Oracle        Backend Intern                            2018
 ```
 
-### `$ git log --graph --since='1 year ago'`
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/34d399/ditikrushna" alt="GitHub contribution graph for ditikrushna" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ditikrushna&bg_color=0d1117&color=c9d1d9&line=34d399&point=38bdf8&area=true&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ditikrushna&bg_color=ffffff&color=24292f&line=059669&point=0284c7&area=true&hide_border=true" />
-    <img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ditikrushna&bg_color=0d1117&color=c9d1d9&line=34d399&point=38bdf8&area=true&hide_border=true" />
-  </picture>
-</p>
-
 ### `$ ./contact.sh`
 
 ```text
