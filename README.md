@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./charts/banner.svg" alt="DitiKrushna Giri — founding engineer, cloud and identity security" width="880" />
+  <img src="./charts/banner.svg" alt="DitiKrushna Giri — Senior Software Engineer, cloud and identity security" width="880" />
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 ```text
 diti@github ~ $ cat about.md
 
-Founding engineer. I build software that decides who and what can reach
+Senior Software Engineer. I build software that decides who and what can reach
 cloud data. The who is people. The what is everything else holding a key:
 service accounts, tokens, workloads.
 
@@ -49,8 +49,8 @@ teams faster. Side work sits in LLM agents, RAG, and AI threat modeling.
 ### `$ git log --oneline career`
 
 ```text
-a3f9c21  (HEAD -> main)  CyberDesk     Founding Engineer, Cloud / Data / NHI     2023 → now
-7be04d8                  Normalyze     Founding Engineer, Cloud & Data Security  2022 → 2023
+a3f9c21  (HEAD -> main)  CyberDesk     Senior Software Engineer, Cloud / Data / NHI  2023 → now
+7be04d8                  Normalyze     Senior Software Engineer, Cloud & Data Security  2022 → 2023
                          └─ acquired by Proofpoint
 c19e6a2                  Woovly        Software Engineer, Backend                2021 → 2022
 52d7f10                  LeewayHertz   Backend Intern                            2020 → 2021
@@ -58,8 +58,6 @@ e81b3c4                  HKUST         Research Intern                          
 0fa29d7                  JPMorgan      Backend Intern                            2019
 9d4c8e1                  Oracle        Backend Intern                            2018
 ```
-
-NIT Tiruchirappalli, then the internships above. Small teams after that: every line of code still shapes the product.
 
 ### `$ ls ~/src`
 
